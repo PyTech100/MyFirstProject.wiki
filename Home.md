@@ -8,3 +8,4 @@ Sara Levi - Developer<br>
 Rivka Cohen - Tester<br>
 
 All rights reserved.
+[Next week](https://github.com/PyTech100/MyFirstProject/wiki/Week1)
